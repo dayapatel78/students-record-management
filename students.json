@@ -1,0 +1,18 @@
+[
+    {
+        "Name": "Dayaram",
+        "Age": 34,
+        "Department": "Extc",
+        "Email": "daya789095@gmail.com",
+        "Marks": 45.0,
+        "ID": 34
+    },
+    {
+        "ID": 56,
+        "Name": "Rohit",
+        "Age": 32,
+        "Department": "mechinical",
+        "Email": "rohit@gmail.com",
+        "Marks": 55.0
+    }
+]
